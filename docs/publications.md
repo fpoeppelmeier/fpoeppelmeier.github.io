@@ -10,10 +10,14 @@ permalink: /publications/
 ### Submitted & in review
 - de Huu, A., Testorf, P., Stocker, T. F., **Pöppelmeier, F.** (2026). Simulated Dansgaard-Oeschger-like events as unforced and self-sustained oscillations of the AMOC. Submitted.
 - MacDougall, A., **Pöppelmeier, F.**, MacIsaac, A. (2026). The emergence of warming proportional to cumulative carbon emissions. Submitted.
-- Testorf, P., Gerber, L., Lippold, J., **Pöppelmeier, F.** (2026). Influence of particle and transport effects on Pa/Th sensitivity to AMOC changes. Paleoceanography & Paleoclimatology, in review.
 - Adloff, M., **Pöppelmeier, F.**, Dinauer, A., Laufkötter, C., Joos, F. (2026). Particle flux dynamics amplify marine carbon cycle differences between climate states. Biogeosciences, in review. doi:[10.5194/egusphere-2026-275](https://doi.org/10.5194/egusphere-2026-275)
+- **Pöppelmeier, F.**, Testorf, P., Gerber, L., Lippold, J. (2026). Slowly settling particles shape the removal of 231Pa and 230Th: toward a more complete understanding of the 231Pa/230Th proxy. Biogeosciences, submitted.
+- Stevenard, N., Capron, É., Bouttes, N., Quiquet, A., Zhang, X., Stepanek, C., Gierz, P., **Pöppelmeier, F.**, Menviel, L., Yin, Q., Meissner, K. J., Wu, Z. (2026). Evaluating climate models against Sea Surface Temperature reconstructions during MIS 9e and 7e: towards coordinated snapshot and transient experiments. Climate of the Past, submitted.
+- Grimmer, M., Traeger, H., Tinner, P., Testorf, P., Baggenstos, D., Schmitt, J., **Pöppelmeier, F.**, Fischer, H. (2026). The upper ocean is Earth's dominant millennial-scale energy reservoir. Submitted.
+- Millet, B., Gray, W. R., de Lavergne, C., Reverdin, G., Waelbroeck, C., Holzer, M., Bostock, H., **Pöppelmeier, F.**, Roche, D. M. (2026). Towards the use of oxygen isotopes for tracking North Atlantic waters in the Southern Ocean. JGR: Oceans, submitted.
 
 ### 2026
+- Testorf, P., Gerber, L., Lippold, J., **Pöppelmeier, F.** (2026). Influence of particle and transport effects on 231Pa/230Th sensitivity to AMOC changes. Paleoceanography and Paleoclimatology 41, e2026PA005483. doi:[10.1029/2026PA005483](https://doi.org/10.1029/2026PA005483)
 - Gerber, L., Lippold, J., Repschläger, J., Friedrich, O., Testorf, P., Ehnis, M., Süfke, F., Blaser, P., **Pöppelmeier, F.**, Jaccard, S. L. (2026). Water-depth-dependent 231Pa/230Th responses in the central North Atlantic since the Last Glacial Maximum. Paleoceanography and Paleoclimatology 41, e2026PA005494. doi:[10.1029/2026PA005494](https://doi.org/10.1029/2026PA005494)
 - Köhler, P., Menviel, L., **Pöppelmeier, F.**, Heaton, T.J., Bard, E., Skinner, L.C. (2026). A model intercomparison of radiocarbon-based marine reservoir ages during the last 55 kyr including abrupt changes in the Atlantic Meridional Overturning Circulation. Climate of the Past 22, 729-746. doi:[10.5194/cp-22-729-2026](https://doi.org/10.5194/cp-22-729-2026)
 
